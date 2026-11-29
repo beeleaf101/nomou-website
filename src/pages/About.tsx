@@ -27,8 +27,8 @@ const milestones = [
 ];
 
 const teamMembers = [
-  { name: 'Ragued CherChari', role: 'CEO & Founder | Technical Lead', bio: 'Founder and CEO, leading NOMOU\\'s vision and the complete technical development of the project — from the sensor node and embedded systems to the connected platform.', initials: 'RC', color: '#1B5E20' },
-  { name: 'Ritaj CherChari', role: 'CDO', bio: 'Leading NOMOU\\'s data strategy and analytics infrastructure, transforming raw sensor streams into meaningful insights that empower farmers to make smarter, data-driven decisions.', initials: 'RC', color: '#2D7A3E' },
+  { name: 'Ragued CherChari', role: 'CEO & Founder | Technical Lead', bio: 'Founder and CEO, leading NOMOU\'s vision and the complete technical development of the project — from the sensor node and embedded systems to the connected platform.', initials: 'RC', color: '#1B5E20' },
+  { name: 'Ritaj CherChari', role: 'CDO', bio: 'Leading NOMOU\'s data strategy and analytics infrastructure, transforming raw sensor streams into meaningful insights that empower farmers to make smarter, data-driven decisions.', initials: 'RC', color: '#2D7A3E' },
 ];
 
 /* ── COUNT UP ────────────────────────────────────────── */
