@@ -1,6 +1,6 @@
 import { Link } from 'react-router';
 import { motion } from 'framer-motion';
-import { Mail, MapPin, Phone, Leaf, Instagram } from 'lucide-react';
+import { MapPin, Phone, Leaf } from 'lucide-react';
 import { useTheme } from '../hooks/useTheme';
 
 const quickLinks = [
@@ -39,17 +39,7 @@ export default function Footer() {
             <p className={`text-sm leading-relaxed mb-6 transition-colors duration-500 ${isDark ? 'text-white/40' : 'text-gray-500'}`}>
               Smart environmental monitoring for agriculture and sustainability in Kuwait.
             </p>
-            <div className="flex gap-2">
-              <motion.a href="https://www.instagram.com/Nomouofficial/" target="_blank" rel="noreferrer"
-                aria-label="Nomouofficial on Instagram" whileHover={{ scale: 1.1, y: -2 }} whileTap={{ scale: 0.95 }}
-                className={`w-9 h-9 rounded-lg flex items-center justify-center text-xs font-bold transition-all duration-200 ${
-                  isDark
-                    ? 'bg-white/5 border border-white/10 text-white/50 hover:bg-green-primary hover:text-white hover:border-green-primary'
-                    : 'bg-white border border-gray-200 text-gray-500 hover:bg-green-primary hover:text-white hover:border-green-primary shadow-xs'
-                }`}>
-                <Instagram size={15} />
-              </motion.a>
-            </div>
+
           </motion.div>
 
           {/* Quick Links */}
@@ -93,8 +83,7 @@ export default function Footer() {
             </h4>
             <ul className="space-y-3">
               {[
-                { icon: Mail, val: 'NomouSupport@gmail.com' },
-                { icon: Phone, val: '+965 94448134' },
+                { icon: Phone, val: '+965 6031 8232' },
                 { icon: MapPin, val: 'Kuwait City, Kuwait' },
               ].map((item) => {
                 const Icon = item.icon;
@@ -105,8 +94,8 @@ export default function Footer() {
                     }`}>
                       <Icon size={14} className="text-green-primary" />
                     </div>
-                    {item.icon === Mail ? (
-                      <a href="mailto:NomouSupport@gmail.com" className={`text-sm pt-1 transition-colors duration-500 hover:text-green-primary ${isDark ? 'text-white/40' : 'text-gray-500'}`}>{item.val}</a>
+                    {item.icon === Phone ? (
+                      <a href="tel:+96560318232" className={`text-sm pt-1 transition-colors duration-500 hover:text-green-primary ${isDark ? 'text-white/40' : 'text-gray-500'}`}>{item.val}</a>
                     ) : (
                       <span className={`text-sm pt-1 transition-colors duration-500 ${isDark ? 'text-white/40' : 'text-gray-500'}`}>{item.val}</span>
                     )}
