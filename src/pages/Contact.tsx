@@ -42,7 +42,7 @@ export default function Contact() {
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     const subject = formData.subject || 'Nomou website inquiry';
-    const body = `Name: ${formData.name}\nEmail: ${formData.email}\n\n${formData.message}`;
+    const body = `Name: ${formData.name}\nEmail: ${formData.email}\nSubject: ${subject}\n\n${formData.message}`;
     window.location.href = `sms:+96560318232?body=${encodeURIComponent(body)}`;
     setSubmitted(true);
     setTimeout(() => { setSubmitted(false); setFormData({ name: '', email: '', subject: '', message: '' }); }, 4000);
@@ -145,7 +145,7 @@ export default function Contact() {
                     <motion.h3 initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.5 }}
                       className={`text-3xl font-black mb-3 transition-colors duration-500 ${text}`}>Opening Messages…</motion.h3>
                     <motion.p initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.7 }}
-                      className={textMuted}>Thank you for reaching out. We&apos;ll get back to you within 24 hours.</motion.p>
+                      className={textMuted}>Your message is ready to send in your messaging app.</motion.p>
                   </motion.div>
                 ) : (
                   <form onSubmit={handleSubmit} className="space-y-6 relative z-10">
